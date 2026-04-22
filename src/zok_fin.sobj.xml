@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDI>
+    <SWOTDI>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <INTERFACE>IFGOSXSERV</INTERFACE>
+     <EDITORDER>0002</EDITORDER>
+     <CREA_REL>755</CREA_REL>
+    </SWOTDI>
+    <SWOTDI>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <INTERFACE>IFSAP</INTERFACE>
+     <EDITORDER>0001</EDITORDER>
+    </SWOTDI>
+   </SWOTDI>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <VERB>GOSADDOBJECTS</VERB>
+     <VERBTYPE>M</VERBTYPE>
+     <CREA_REL>755</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>GOSAddObjects</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <TABELEM>X</TABELEM>
+     <ELEMTYPE>E</ELEMTYPE>
+     <SYNCHRON>X</SYNCHRON>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <VERB>RECON_ID</VERB>
+     <VERBTYPE>K</VERBTYPE>
+     <CREA_REL>755</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>RECON_ID</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <REFSTRUCT>ZOK_ICEFT</REFSTRUCT>
+     <REFFIELD>RECON_ID</REFFIELD>
+     <ELEMTYPE>E</ELEMTYPE>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTOL>
+    <SWOTOL>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <AREA>*ROOT</AREA>
+     <AREACLASS>04</AREACLASS>
+     <MAINENTRY>X</MAINENTRY>
+    </SWOTOL>
+   </SWOTOL>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <LANGUAGE>T</LANGUAGE>
+     <VERB>GOSADDOBJECTS</VERB>
+     <DESCRIPT>Nesneler ekle</DESCRIPT>
+     <SHORTTEXT>İş nesnelerini genel hizmetlere aktar</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZOK_FIN</OBJTYPE>
+     <LANGUAGE>T</LANGUAGE>
+     <VERB>RECON_ID</VERB>
+     <DESCRIPT>Numara</DESCRIPT>
+     <SHORTTEXT>10 basamaklı numara</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZOK_FIN</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>T</ACTIVELANG>
+     <PROGNAME>ZOK_FIN_PRG</PROGNAME>
+     <EDITELEM>ZOK_FIN</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <APPLIC>*</APPLIC>
+     <CREA_REL>755</CREA_REL>
+     <CHAN_REL>755</CHAN_REL>
+     <VERSION>755</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>10</KEYLENGTH>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZOK_FIN</NAME>
+     <LANGUAGE>T</LANGUAGE>
+     <NTEXT>t.y obje</NTEXT>
+     <STEXT>talimat yonetim obje</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>
